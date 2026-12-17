@@ -1,0 +1,32 @@
+name: Branding synchronization preview
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: branding-sync
+  cancel-in-progress: false
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - uses: actions/create-github-app-token@v2
+        id: app
+        with:
+          app-id: ${{ vars.HANDOFF_APP_ID }}
+          private-key: ${{ secrets.HANDOFF_PRIVATE_KEY }}
+          owner: Cdaprod
+          permission-contents: read
+      - run: python scripts/sync-branding.py
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: branding-manifest
+          path: branding-manifest.json
+          retention-days: 7
