@@ -1,7 +1,7 @@
 <!-- cdaprod:branding:start -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod" width="80%">
-  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod" width="80%">
+  <img src="./assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod" width="80%">
+  <img src="./assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod" width="80%">
 </p>
 <!-- cdaprod:branding:end -->
 
@@ -53,7 +53,7 @@ This streaming setup powers my tech content creation across various platforms. F
       <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
     </a>
     <a href="https://github.com/sponsors/Cdaprod">
-      <img src="https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=#white" alt="Sponsor on GitHub" />
+      <img src="https://img.shields.io/badge/sponsor-30363D?style=for-the-badge&logo=GitHub-Sponsors&logoColor=white" alt="Sponsor on GitHub" />
     </a>
   </p>
   
@@ -102,28 +102,25 @@ This streaming setup powers my tech content creation across various platforms. F
 ---
 
 <div align="center">
-  <img src="/public/SVG/skill-meter.svg" alt="Skill Meter" style="margin-right: 10px;">
+  <img src="./public/SVG/skill-meter.svg" width="560" alt="Skill Meter" style="margin-right: 10px;">
 </div>
 
 ---
 
-<div align="center" class="flex-container" style="margin-top: 20px;">
-  <img src="https://github-readme-stats.vercel.app/api?username=Cdaprod&show_icons=true&theme=radical" alt="GitHub Stats" style="margin-right: 10px;">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cdaprod&theme=dark" alt="GitHub Streak">
+<div align="center">
+  <a href="https://github.com/Cdaprod#contributions">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Cdaprod&theme=dark" alt="GitHub contribution totals and streaks">
+  </a>
+  <p><a href="https://github.com/Cdaprod#contributions">View live GitHub contributions</a></p>
 </div>
 
 ---
 
-<div align="center" class="flex-container" style="margin-top: 20px;">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cdaprod&layout=compact&theme=vision-friendly-dark" alt="Top Langs">
-</div>
+<p align="center"><a href="https://github.com/Cdaprod?tab=repositories">Explore my repositories and languages</a></p>
   
-<div align="center" class="flex-container" style="margin-top: 20px;">
-  <img src="/public/SVG/project-showcase.svg" alt="Publication Showcase" style="margin-right: 10px;">
-</div>
-
-<div align="center" class="flex-container" style="margin-top: 20px;">
-  <p>☝️ I wrote this SVG in text, so links are kinda finicky. 😅</p>
+<div align="center">
+  <img src="./public/SVG/project-showcase.svg" width="560" alt="Selected MinIO publications">
+  <p><a href="https://blog.min.io/minio-powered-langchain-agent-with-langserve/">LangChain Agent API</a> · <a href="https://blog.min.io/minio-weaviate-unstructured-io/">Dynamic ETL</a> · <a href="https://blog.min.io/disaster-proof-minio-with-gitops/">Disaster Proof MinIO</a></p>
 </div>
 
 ---
@@ -401,8 +398,6 @@ Thank you for exploring my profile! Let's dive into my projects and work togethe
 
 *Crafted with dedication and caffeine by David.*
 
-<p align="center"> 
-  Visitor count<br>
-  <img src="https://profile-counter.glitch.me/cdaprod/count.svg" />
+<p align="center">
+  <a href="https://github.com/Cdaprod#contributions">View my GitHub contribution activity</a>
 </p>
-[](https://profile-counter.glitch.me/cdaprod/count.svg)
