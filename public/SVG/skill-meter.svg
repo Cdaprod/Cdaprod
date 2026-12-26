@@ -1,9 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" 
-     xmlns:xlink="http://www.w3.org/1999/xlink" 
-     viewBox="0 0 400 300" 
-     width="100%" 
-     height="100%" 
-     style="max-width: 800px; height: auto; display: block; margin: auto;">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250" role="img" aria-label="Core competencies">
   <style>
     .skill-bar {
       transition: width 0.5s ease-out, fill 0.3s;
@@ -79,49 +74,37 @@
     <g transform="translate(20, 50)">
       <text x="0" y="15" class="skill-text">DevOps &amp; Cloud</text>
       <rect x="150" y="0" width="200" height="20" class="skill-bg" />
-      <rect class="skill-bar" data-skill="DevOps" x="150" y="0" width="0" height="20">
-        <animate attributeName="width" from="0" to="180" dur="1s" fill="freeze" />
-      </rect>
+      <rect class="skill-bar" data-skill="DevOps" x="150" y="0" width="180" height="20" />
     </g>
 
     <g transform="translate(20, 80)">
       <text x="0" y="15" class="skill-text">Containerization</text>
       <rect x="150" y="0" width="200" height="20" class="skill-bg" />
-      <rect class="skill-bar" data-skill="Containerization" x="150" y="0" width="0" height="20">
-        <animate attributeName="width" from="0" to="170" dur="1s" fill="freeze" />
-      </rect>
+      <rect class="skill-bar" data-skill="Containerization" x="150" y="0" width="170" height="20" />
     </g>
 
     <g transform="translate(20, 110)">
       <text x="0" y="15" class="skill-text">Programming</text>
       <rect x="150" y="0" width="200" height="20" class="skill-bg" />
-      <rect class="skill-bar" data-skill="Programming" x="150" y="0" width="0" height="20">
-        <animate attributeName="width" from="0" to="160" dur="1s" fill="freeze" />
-      </rect>
+      <rect class="skill-bar" data-skill="Programming" x="150" y="0" width="160" height="20" />
     </g>
 
     <g transform="translate(20, 140)">
       <text x="0" y="15" class="skill-text">AI &amp; ML</text>
       <rect x="150" y="0" width="200" height="20" class="skill-bg" />
-      <rect class="skill-bar" data-skill="AI" x="150" y="0" width="0" height="20">
-        <animate attributeName="width" from="0" to="150" dur="1s" fill="freeze" />
-      </rect>
+      <rect class="skill-bar" data-skill="AI" x="150" y="0" width="150" height="20" />
     </g>
 
     <g transform="translate(20, 170)">
       <text x="0" y="15" class="skill-text">Data Storage</text>
       <rect x="150" y="0" width="200" height="20" class="skill-bg" />
-      <rect class="skill-bar" data-skill="Data" x="150" y="0" width="0" height="20">
-        <animate attributeName="width" from="0" to="175" dur="1s" fill="freeze" />
-      </rect>
+      <rect class="skill-bar" data-skill="Data" x="150" y="0" width="175" height="20" />
     </g>
 
     <g transform="translate(20, 200)">
       <text x="0" y="15" class="skill-text">Networking</text>
       <rect x="150" y="0" width="200" height="20" class="skill-bg" />
-      <rect class="skill-bar" data-skill="Networking" x="150" y="0" width="0" height="20">
-        <animate attributeName="width" from="0" to="155" dur="1s" fill="freeze" />
-      </rect>
+      <rect class="skill-bar" data-skill="Networking" x="150" y="0" width="155" height="20" />
     </g>
   </g>
 </svg>
